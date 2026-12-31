@@ -1,0 +1,5 @@
+IsolationForest outliers: 97
+LOF outliers: 97
+Flagged by both: 13
+Jaccard agreement: 0.072
+Spearman(iso_score, lof_score): 0.167

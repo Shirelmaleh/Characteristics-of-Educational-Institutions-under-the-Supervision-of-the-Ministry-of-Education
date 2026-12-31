@@ -1,0 +1,6 @@
+﻿inst_id,inst_name,authority,supervision,legal_status,edu_type,inst_type,grade_from,grade_to,founding_year,elig_comprehensive,elig_welfare,elig_tuition,submits_bagrut,most unusual (z-score),students_2011,students_2012,students_2013,students_2014,students_2015
+520593,עציון מד,בני ברק,State-Religious,רשמי,מיוחד,מיוחד,1.0,12.0,1976.0,0.0,1.0,0.0,1.0,"elig_neighborhood=+4.0, long_day_יוחא ללא כי=+4.0, edu_type_מיוחד=+3.5",59.0,56.0,62.0,70.0,75.0
+620062,מוריה,אשקלון,State-Religious,רשמי,מיוחד,מיוחד,1.0,12.0,1950.0,0.0,1.0,0.0,1.0,"long_day_יוחא ללא כי=+4.0, edu_type_מיוחד=+3.5, elig_welfare=+3.3",62.0,72.0,74.0,86.0,72.0
+620153,מעלות,אשדוד,State-Religious,רשמי,מיוחד,מיוחד,1.0,12.0,1950.0,0.0,1.0,0.0,1.0,"elig_neighborhood=+4.0, edu_type_מיוחד=+3.5, elig_welfare=+3.3",116.0,112.0,106.0,107.0,95.0
+190090,מדרש יחיאל,ביתר עילית,Haredi,ת. י,רגיל,רגיל,9.0,12.0,2003.0,0.0,0.0,0.0,0.0,"log_students=-4.8, legal_status_ת. י=+3.5, grade_from=+1.5",92.0,95.0,104.0,85.0,1.0
+176156,"ביה""ס ע""ש דביקו",ירושלים,Haredi,ת. י,רגיל,רגיל,9.0,12.0,2002.0,0.0,0.0,0.0,0.0,"log_students=-4.8, legal_status_ת. י=+3.5, grade_from=+1.5",60.0,71.0,57.0,64.0,1.0
