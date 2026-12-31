@@ -40,17 +40,4 @@ The final-test schools were never in a test set before, but they were part of th
 - `figures/` - figures created by the notebook
 - `outputs/` - result tables created by the notebook
 
-## How to run
-
-Extract the whole zip first. Python 3.10-3.14 is supported. In a terminal, inside the project folder:
-
-```
-python -m pip install -r requirements.txt
-python -m notebook code/project.ipynb
-```
-
-Then choose Kernel → Restart & Run All. The full run took about 90 minutes on a 2-core machine.
-
-## Use of GenAI
-
 Code cells marked `### CODE BY CLAUDE (GenAI) ###`, the explanations and conclusions in the notebook, and this README were written or edited with Claude.
