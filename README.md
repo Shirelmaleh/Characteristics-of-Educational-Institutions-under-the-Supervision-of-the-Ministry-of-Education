@@ -40,4 +40,3 @@ The final-test schools were never in a test set before, but they were part of th
 - `figures/` - figures created by the notebook
 - `outputs/` - result tables created by the notebook
 
-Code cells marked `### CODE BY CLAUDE (GenAI) ###`, the explanations and conclusions in the notebook, and this README were written or edited with Claude.
