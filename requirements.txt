@@ -1,0 +1,11 @@
+numpy==2.2.6; python_version < "3.14"
+numpy==2.3.5; python_version >= "3.14"
+scipy==1.15.3; python_version < "3.11"
+scipy==1.17.1; python_version >= "3.11"
+scikit-learn==1.7.2; python_version < "3.11"
+scikit-learn==1.9.1; python_version >= "3.11"
+pandas==2.3.3
+matplotlib==3.10.8
+seaborn==0.13.2
+openpyxl==3.1.5
+jupyter
